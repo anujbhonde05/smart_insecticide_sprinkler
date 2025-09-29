@@ -1,0 +1,20 @@
+<!-- 
+This is a conceptual representation of the PNG icons needed.
+For actual APK building, you would need to convert the SVG to PNG files
+in the following resolutions:
+
+mipmap-mdpi: 48x48px
+mipmap-hdpi: 72x72px  
+mipmap-xhdpi: 96x96px
+mipmap-xxhdpi: 144x144px
+mipmap-xxxhdpi: 192x192px
+
+The icon should be based on our agricultural theme:
+- Green background gradient
+- Golden wheat stems
+- Small blue tractor
+- "Smart Farmer" text (optional for smaller sizes)
+
+For now, Flutter will use the existing default icons,
+but the adaptive icon will show on Android 8.0+ devices.
+-->
